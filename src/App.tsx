@@ -140,7 +140,7 @@ export default function App() {
 
       {/* Envelope grid - Always visible */}
       <div className="envelopes-grid">
-        {wishes.map((wish, index) => (
+        {wishes.map((_, index) => (
           <div
             key={index}
             className="envelope-card"
